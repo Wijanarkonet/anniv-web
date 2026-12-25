@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Anniversary Memory Book</title>
+  <meta name="description" content="A romantic digital memory book celebrating our anniversary and the story we continue to write together.">
+
+  <!-- Google Fonts: Editorial Serif, Body Serif, and Handwritten Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Subtle vintage paper grain overlay (pure SVG noise, pointer-events: none) -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#hero">Skip to main story</a>
+
+  <!-- Minimal Editorial Top Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#opening" class="brand-mark" id="nav-couple-names">Our Story</a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary sections">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#our-story">Our Story</a></li>
+          <li><a href="#love-counter">Counter</a></li>
+          <li><a href="#our-memories">Memories</a></li>
+          <li><a href="#little-moments">Moments</a></li>
+          <li><a href="#love-letter">Letter</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 1: CINEMATIC OPENING SLIDESHOW
+         ========================================================= -->
+    <section class="opening-section" id="opening" aria-label="Cinematic opening slideshow">
+      <div class="opening-slides" id="opening-slides" aria-hidden="true"></div>
+      <div class="opening-overlay" aria-hidden="true"></div>
+
+      <!-- Botanical line-art corner ornament -->
+      <svg class="opening-botanical opening-botanical--tl" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M18 162 C36 112, 72 78, 134 32" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M52 114 C44 88, 52 68, 72 56 C70 78, 62 98, 52 114Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M84 82 C108 76, 126 82, 138 98 C116 98, 98 92, 84 82Z" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="138" cy="28" r="6" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M138 14 C143 22, 143 34, 138 42 M124 28 C132 23, 144 23, 152 28" stroke="currentColor" stroke-width="1.1"/>
+      </svg>
+
+      <!-- Tambahan ornamen pojok kanan bawah -->
+      <svg class="opening-botanical opening-botanical--br" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M18 162 C36 112, 72 78, 134 32" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M52 114 C44 88, 52 68, 72 56 C70 78, 62 98, 52 114Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M84 82 C108 76, 126 82, 138 98 C116 98, 98 92, 84 82Z" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="138" cy="28" r="6" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M138 14 C143 22, 143 34, 138 42 M124 28 C132 23, 144 23, 152 28" stroke="currentColor" stroke-width="1.1"/>
+      </svg>
+
+      <!-- Tambahan ornamen pojok kanan atas -->
+      <svg class="opening-botanical opening-botanical--tr" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M18 162 C36 112, 72 78, 134 32" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M52 114 C44 88, 52 68, 72 56 C70 78, 62 98, 52 114Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M84 82 C108 76, 126 82, 138 98 C116 98, 98 92, 84 82Z" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="138" cy="28" r="6" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M138 14 C143 22, 143 34, 138 42 M124 28 C132 23, 144 23, 152 28" stroke="currentColor" stroke-width="1.1"/>
+      </svg>
+
+      <!-- Tambahan ornamen pojok kiri bawah -->
+      <svg class="opening-botanical opening-botanical--bl" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+        <path d="M18 162 C36 112, 72 78, 134 32" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        <path d="M52 114 C44 88, 52 68, 72 56 C70 78, 62 98, 52 114Z" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M84 82 C108 76, 126 82, 138 98 C116 98, 98 92, 84 82Z" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="138" cy="28" r="6" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M138 14 C143 22, 143 34, 138 42 M124 28 C132 23, 144 23, 152 28" stroke="currentColor" stroke-width="1.1"/>
+      </svg>
+
+      <div class="opening-content">
+        <p class="opening-kicker" id="opening-kicker">Chapter of Us</p>
+        <h1 class="opening-headline" id="opening-headline">A Little Story About Us</h1>
+        <p class="opening-subtext" id="opening-subtext">
+          Every quiet afternoon, every shared laugh, kept gently in one place.
+        </p>
+
+        <div class="opening-controls">
+          <a href="#hero" class="btn btn-primary" id="explore-btn">Explore Our Story</a>
+          <button type="button" class="btn btn-ghost" id="replay-opening-btn" hidden>
+            Replay Slideshow
+          </button>
+        </div>
+
+        <div class="opening-date" aria-label="18 May 2025">
+          <span class="opening-date__side">DEC</span>
+          <span class="opening-date__day">25</span>
+          <span class="opening-date__side">2024</span>
+        </div>
+
+        <div class="opening-progress" aria-label="Slideshow progress">
+          <div class="opening-dots" id="opening-dots"></div>
+          <span class="opening-status" id="opening-status">01 / 03</span>
+        </div>
+      </div>
+
+      <!-- Torn paper bottom divider into Hero -->
+      <div class="torn-edge torn-edge--bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+          <path d="M0,28 L38,38 L74,22 L118,40 L164,26 L210,36 L256,18 L308,35 L355,25 L410,42 L462,21 L512,34 L568,20 L618,39 L672,24 L728,37 L782,19 L836,36 L892,23 L946,41 L1002,22 L1058,38 L1114,21 L1172,36 L1228,24 L1284,40 L1342,20 L1395,35 L1440,26 L1440,60 L0,60 Z" fill="#F7F3E9"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 2: WELCOME / HERO
+         ========================================================= -->
+    <section class="hero-section section-pad" id="hero" aria-labelledby="hero-couple-names">
+      <div class="floating-hearts" id="floating-hearts" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="script-eyebrow">Happy Anniversary</p>
+          <h2 class="hero-names" id="hero-couple-names">Nama Pasangan</h2>
+          <p class="hero-date" id="hero-date">18 Mei 2025</p>
+          <p class="hero-quote" id="hero-message">Every moment with you is special.</p>
+
+          <div class="hero-botanical-divider" aria-hidden="true">
+            <img src="assets/decorations/flowers.png" alt="" class="flower-ornament" loading="lazy">
+          </div>
+        </div>
+
+        <div class="hero-portrait reveal">
+          <figure class="editorial-frame editorial-frame--hero">
+            <div class="tape-strip tape-strip--top" aria-hidden="true"></div>
+            <div class="media-box media-box--portrait">
+              <img src="assets/images/main-photo.jpg" alt="Main couple portrait" id="hero-main-photo" class="managed-img">
+            </div>
+            <figcaption class="editorial-caption">
+              <span class="caption-label">Volume I</span>
+              <span class="caption-note" id="hero-photo-caption">Collected Memories</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: OUR STORY
+         ========================================================= -->
+    <section class="story-section section-pad" id="our-story" aria-labelledby="story-title">
+      <!-- Torn paper top edge -->
+      <div class="torn-edge torn-edge--top" aria-hidden="true">
+        <svg viewBox="0 0 1440 48" preserveAspectRatio="none">
+          <path d="M0,18 L48,6 L96,24 L152,10 L214,28 L272,8 L334,24 L394,12 L456,29 L518,9 L580,22 L640,7 L704,26 L768,11 L832,27 L894,8 L958,23 L1022,9 L1088,28 L1152,12 L1218,25 L1284,8 L1352,24 L1410,10 L1440,18 L1440,0 L0,0 Z" fill="#F7F3E9"/>
+        </svg>
+      </div>
+
+      <div class="container story-layout">
+        <div class="story-media reveal">
+          <div class="story-scrapbook">
+            <div class="media-box media-box--story torn-photo">
+              <img src="assets/images/memory-1.jpg" alt="Our story memory" id="story-image" class="managed-img">
+            </div>
+            <img src="assets/decorations/flowers.png" alt="" class="story-flower-accent" aria-hidden="true" loading="lazy">
+          </div>
+        </div>
+
+        <article class="story-text reveal">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title" id="story-title">How Our Pages Began</h2>
+          <div class="story-paragraphs" id="story-paragraphs">
+            <!-- Populated dynamically by script.js -->
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: LOVE COUNTER
+         ========================================================= -->
+    <section class="counter-section section-pad" id="love-counter" aria-labelledby="counter-heading">
+      <div class="container counter-wrapper reveal">
+        <div class="counter-header">
+          <span class="section-tag">Time Together</span>
+          <h2 class="section-title" id="counter-heading">Every Second With You</h2>
+          <p class="counter-since" id="counter-since">Counting from our beginning</p>
+        </div>
+
+        <div class="counter-grid" role="timer" aria-live="off" aria-label="Relationship duration counter">
+          <div class="counter-unit">
+            <span class="counter-value" id="count-years">--</span>
+            <span class="counter-label">Tahun</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="count-months">--</span>
+            <span class="counter-label">Bulan</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="count-days">--</span>
+            <span class="counter-label">Hari</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="count-hours">--</span>
+            <span class="counter-label">Jam</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="count-minutes">--</span>
+            <span class="counter-label">Menit</span>
+          </div>
+          <div class="counter-unit">
+            <span class="counter-value" id="count-seconds">--</span>
+            <span class="counter-label">Detik</span>
+          </div>
+        </div>
+
+        <p class="counter-note" id="counter-note"></p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: OUR MEMORIES
+         ========================================================= -->
+    <section class="memories-section section-pad" id="our-memories" aria-labelledby="memories-heading">
+      <div class="container">
+        <div class="section-intro section-intro--split reveal">
+          <div>
+            <span class="section-tag">Scrapbook Archive</span>
+            <h2 class="section-title" id="memories-heading">Our Memories</h2>
+          </div>
+          <p class="section-lead">
+            Klik setiap foto untuk membuka cerita kecil di baliknya dalam tampilan penuh.
+          </p>
+        </div>
+
+        <div class="memories-gallery" id="memories-gallery">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: LITTLE MOMENTS
+         ========================================================= -->
+    <section class="moments-section section-pad" id="little-moments" aria-labelledby="moments-heading">
+      <div class="container">
+        <div class="section-intro reveal">
+          <span class="section-tag">Small Chapters</span>
+          <h2 class="section-title" id="moments-heading">Little Moments</h2>
+          <p class="section-lead">
+            Hal-hal sederhana yang diam-diam menjadi bagian favorit dari hari-hari kita.
+          </p>
+        </div>
+
+        <div class="moments-grid" id="moments-grid">
+          <!-- Populated dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: LOVE LETTER
+         ========================================================= -->
+    <section class="letter-section section-pad" id="love-letter" aria-labelledby="letter-heading">
+      <div class="container letter-container reveal">
+        <div class="section-intro section-intro--center">
+          <span class="section-tag">A Note For You</span>
+          <h2 class="section-title" id="letter-heading">Love Letter</h2>
+        </div>
+
+        <div class="envelope-stage" id="envelope-stage">
+          <!-- Interactive Envelope -->
+          <div class="envelope" id="envelope" aria-hidden="true">
+            <div class="envelope-back"></div>
+            <div class="envelope-sheet-preview"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front"></div>
+            <div class="wax-seal" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="20" fill="#244E78"/>
+                <circle cx="24" cy="24" r="16" stroke="#F7F3E9" stroke-width="1" stroke-dasharray="2 2"/>
+                <path d="M24 31 C24 31 16 25.5 16 20.5 C16 17.8 18.2 16 20.5 16 C22.1 16 23.4 16.9 24 18.2 C24.6 16.9 25.9 16 27.5 16 C29.8 16 32 17.8 32 20.5 C32 25.5 24 31 24 31Z" fill="#F7F3E9"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="letter-actions">
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="open-letter-btn"
+              aria-expanded="false"
+              aria-controls="letter-paper"
+            >
+              Open My Letter
+            </button>
+          </div>
+
+          <!-- Revealed Cream Letter Paper -->
+          <article class="letter-paper" id="letter-paper" hidden>
+            <img src="assets/decorations/flowers.png" alt="" class="letter-flower letter-flower--tr" aria-hidden="true" loading="lazy">
+            <div class="letter-content">
+              <p class="letter-salutation" id="letter-salutation">My Dearest,</p>
+              <div class="letter-body" id="letter-body">
+                <!-- Populated dynamically by script.js -->
+              </div>
+              <p class="letter-closing" id="letter-closing">With all my love,</p>
+              <p class="letter-signature" id="letter-signature">Yours Always</p>
+            </div>
+            <div class="letter-footer-actions">
+              <button type="button" class="btn btn-ghost btn-small" id="close-letter-btn">
+                Close Envelope
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: FOREVER & ALWAYS
+         ========================================================= -->
+    <section class="forever-section section-pad" id="forever" aria-labelledby="forever-heading">
+      <div class="container forever-layout reveal">
+        <div class="forever-photo-wrap">
+          <figure class="editorial-frame editorial-frame--closing">
+            <div class="media-box media-box--landscape torn-photo">
+              <video class="closing-video" src="assets/images/closing-video.mp4" autoplay muted loop playsinline controls></video>
+            </div>
+          </figure>
+          <img src="assets/decorations/flowers.png" alt="" class="forever-flower" aria-hidden="true" loading="lazy">
+        </div>
+
+        <div class="forever-copy">
+          <span class="section-tag">Forever &amp; Always</span>
+          <h2 class="forever-title" id="forever-heading">To More Memories Together</h2>
+          <p class="forever-message" id="closing-message">
+            Thank you for being my favorite person, my safe place, and my sweetest story.
+          </p>
+          <a href="#opening" class="btn btn-ghost">Back to Top</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-names" id="footer-names">Our Anniversary Memory Book</p>
+      <p class="footer-meta" id="footer-year">Crafted with love</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX MODAL FOR OUR MEMORIES
+       ========================================================= -->
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close photo viewer"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-stage">
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--prev"
+          id="lightbox-prev"
+          aria-label="Previous memory"
+        >
+          &#8249;
+        </button>
+
+        <figure class="lightbox-figure">
+          <div class="lightbox-img-wrap">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" id="lightbox-img" class="managed-img">
+          </div>
+          <figcaption class="lightbox-meta">
+            <div class="lightbox-meta-top">
+              <span class="lightbox-date" id="lightbox-date"></span>
+              <span class="lightbox-counter" id="lightbox-counter"></span>
+            </div>
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+          </figcaption>
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--next"
+          id="lightbox-next"
+          aria-label="Next memory"
+        >
+          &#8250;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FLOATING BACKGROUND MUSIC CONTROLLER
+       ========================================================= -->
+  <aside class="music-player" id="music-player" aria-label="Background music player">
+    <audio id="bg-audio" preload="none" loop></audio>
+
+    <button
+      type="button"
+      class="music-toggle"
+      id="music-toggle"
+      aria-label="Play background music"
+      aria-pressed="false"
+    >
+      <span class="music-bars" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      <span class="music-btn-text" id="music-btn-text">Play Music</span>
+    </button>
+
+    <div class="music-volume-wrap">
+      <label for="music-volume" class="sr-only">Music volume</label>
+      <input
+        type="range"
+        id="music-volume"
+        class="music-volume"
+        min="0"
+        max="1"
+        step="0.05"
+        value="0.5"
+        aria-label="Volume"
+      >
+    </div>
+
+    <p class="music-status" id="music-status" role="status" aria-live="polite" hidden></p>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
